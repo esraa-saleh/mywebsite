@@ -122,7 +122,7 @@ highlight_name: false
 
 Hi there citizen of the Internet! My name is Esra'a, pleasure to meet you! 
 
-I currently do research in Computer Science at [Mila](https://mila.quebec/en/) and the [University of Montreal](https://www.umontreal.ca/). Prior to that, I completed a Computer Science Masters at the [University of Alberta](https://www.ualberta.ca/index.html), [Amii](https://www.amii.ca/) and the [RLAI Lab](http://rlai.ualberta.ca/), as well as a Computer Science Bachelor's with a minor in Math at [Carleton University](https://carleton.ca/).
+I am a PhD student researcher doing research in Computer Science at [Mila](https://mila.quebec/en/) and the [University of Montreal](https://www.umontreal.ca/). Prior to that, I completed a Computer Science Masters at the [University of Alberta](https://www.ualberta.ca/index.html), [Amii](https://www.amii.ca/) and the [RLAI Lab](http://rlai.ualberta.ca/), as well as a Computer Science Bachelor's with a minor in Math at [Carleton University](https://carleton.ca/).
 
  My interests are in Artificial Intelligence and Machine Learning. I have been enjoying working on algorithms at the intersection of reinforcement learning, world modelling and exploration. In applications, I like problems that have no known human solutions or problems that have a large potential for social good. Examples include problems in drug discovery, climate change, public policy, automated theorem proving in mathematics, agentic dev tools for gaining efficiency, and general robotics for science labs.
 
